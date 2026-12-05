@@ -1,0 +1,62 @@
+{
+  "impulse": {
+    "complex_outputs": 64,
+    "sha256": "17a6dec35727bbf34e8e43f358945dc4dc44a4870440a1412402fcfaa4edaa8f",
+    "parallel_cycles_to_first": 12,
+    "folded_cycles_to_first": 20
+  },
+  "full_rate": {
+    "complex_outputs": 1024,
+    "sha256": "627399f567097df5833b401b9c56afd758ee665d30ba1bff67bfe5bad182a8ea",
+    "parallel_cycles_to_first": 12,
+    "folded_cycles_to_first": 20
+  },
+  "phase_change_no_stalls": {
+    "complex_outputs": 1024,
+    "sha256": "fc535f04ea0e28b09d55fe3666184f3fe49dfd9361495643dd67093e861286ff",
+    "parallel_cycles_to_first": 12,
+    "folded_cycles_to_first": 20
+  },
+  "phase_change_stalls": {
+    "complex_outputs": 1024,
+    "sha256": "fc535f04ea0e28b09d55fe3666184f3fe49dfd9361495643dd67093e861286ff",
+    "parallel_cycles_to_first": 25,
+    "folded_cycles_to_first": 25
+  },
+  "reset_with_pending_outputs": {
+    "complex_outputs": 1024,
+    "sha256": "fc535f04ea0e28b09d55fe3666184f3fe49dfd9361495643dd67093e861286ff",
+    "parallel_cycles_to_first": 27,
+    "folded_cycles_to_first": 27
+  },
+  "large_bursty": {
+    "complex_outputs": 2048,
+    "sha256": "d171fd17721b05c0f708d83bfdb6ff3dc3a3586d203a226ad09caef0fac30e18",
+    "parallel_cycles_to_first": 28,
+    "folded_cycles_to_first": 28
+  },
+  "long_backpressure": {
+    "complex_outputs": 512,
+    "sha256": "9c662c9e73e6600617da3e151d49129331da588dffe5df2b96fb75ed0b0b06c3",
+    "parallel_cycles_to_first": 416,
+    "folded_cycles_to_first": 416
+  },
+  "positive_clip": {
+    "complex_outputs": 64,
+    "sha256": "77a0d9359465f366db4c9347680cf37f189abfde218d7b7098b5bc1ae36d9113",
+    "parallel_cycles_to_first": 12,
+    "folded_cycles_to_first": 20
+  },
+  "negative_clip": {
+    "complex_outputs": 64,
+    "sha256": "2f9374c5bddff75fc79c472a8cdcacf39dc414a40ef5a6c351bf7db44311dba3",
+    "parallel_cycles_to_first": 12,
+    "folded_cycles_to_first": 20
+  },
+  "zero_and_tail": {
+    "complex_outputs": 5,
+    "sha256": "0e7c651a4231362e21dc83c72fa1b0641d5013806dcc10fda1a6d0bd9ec72fef",
+    "parallel_cycles_to_first": 12,
+    "folded_cycles_to_first": 20
+  }
+}

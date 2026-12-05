@@ -1,0 +1,82 @@
+{
+  "impulse": {
+    "in": 256,
+    "out": 64,
+    "latency": 20,
+    "cycles": 273,
+    "blocked_input": 0,
+    "source_gaps": 0
+  },
+  "full_rate": {
+    "in": 4096,
+    "out": 1024,
+    "latency": 20,
+    "cycles": 4113,
+    "blocked_input": 0,
+    "source_gaps": 0
+  },
+  "phase_change_no_stalls": {
+    "in": 4099,
+    "out": 1024,
+    "latency": 20,
+    "cycles": 4113,
+    "blocked_input": 0,
+    "source_gaps": 0
+  },
+  "phase_change_stalls": {
+    "in": 4099,
+    "out": 1024,
+    "latency": 25,
+    "cycles": 8023,
+    "blocked_input": 1994,
+    "source_gaps": 1915
+  },
+  "reset_with_pending_outputs": {
+    "in": 4099,
+    "out": 1024,
+    "latency": 27,
+    "cycles": 7928,
+    "blocked_input": 1989,
+    "source_gaps": 1826
+  },
+  "large_bursty": {
+    "in": 8195,
+    "out": 2048,
+    "latency": 28,
+    "cycles": 15995,
+    "blocked_input": 3949,
+    "source_gaps": 3837
+  },
+  "long_backpressure": {
+    "in": 2051,
+    "out": 512,
+    "latency": 416,
+    "cycles": 10059,
+    "blocked_input": 7064,
+    "source_gaps": 933
+  },
+  "positive_clip": {
+    "in": 256,
+    "out": 64,
+    "latency": 20,
+    "cycles": 273,
+    "blocked_input": 0,
+    "source_gaps": 0
+  },
+  "negative_clip": {
+    "in": 256,
+    "out": 64,
+    "latency": 20,
+    "cycles": 273,
+    "blocked_input": 0,
+    "source_gaps": 0
+  },
+  "zero_and_tail": {
+    "in": 21,
+    "out": 5,
+    "latency": 20,
+    "cycles": 37,
+    "blocked_input": 0,
+    "source_gaps": 0
+  }
+}

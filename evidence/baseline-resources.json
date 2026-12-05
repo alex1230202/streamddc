@@ -1,0 +1,14 @@
+{
+  "target": "Lattice ECP5 family",
+  "top": "stream_ddc",
+  "port_bits": 102,
+  "cells": {
+    "$scopeinfo": 3,
+    "CCU2C": 997,
+    "L6MUX21": 66,
+    "LUT4": 4351,
+    "MULT18X18D": 36,
+    "PFUMX": 719,
+    "TRELLIS_FF": 4170
+  }
+}

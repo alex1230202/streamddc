@@ -1,0 +1,2 @@
+PASS fold=2 exact_outputs=384 wide_preadd_events=384 stalled_outputs=816
+PASS fold=4 exact_outputs=384 wide_preadd_events=809 stalled_outputs=1266

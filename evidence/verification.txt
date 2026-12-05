@@ -1,0 +1,47 @@
+Icarus Verilog version 12.0 (stable) ()
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+"nextpnr-ecp5" -- Next Generation Place and Route (Version 0.7-1+b2)
+Python 3.12.16
+impulse PASS in=256 out=64 latency=20 cycles=273 blocked_input=0 source_gaps=0
+full_rate PASS in=4096 out=1024 latency=20 cycles=4113 blocked_input=0 source_gaps=0
+phase_change_no_stalls PASS in=4099 out=1024 latency=20 cycles=4113 blocked_input=0 source_gaps=0
+phase_change_stalls PASS in=4099 out=1024 latency=25 cycles=8023 blocked_input=1994 source_gaps=1915
+reset_with_pending_outputs PASS in=4099 out=1024 latency=27 cycles=7928 blocked_input=1989 source_gaps=1826
+large_bursty PASS in=8195 out=2048 latency=28 cycles=15995 blocked_input=3949 source_gaps=3837
+long_backpressure PASS in=2051 out=512 latency=416 cycles=10059 blocked_input=7064 source_gaps=933
+positive_clip PASS in=256 out=64 latency=20 cycles=273 blocked_input=0 source_gaps=0
+negative_clip PASS in=256 out=64 latency=20 cycles=273 blocked_input=0 source_gaps=0
+zero_and_tail PASS in=21 out=5 latency=20 cycles=37 blocked_input=0 source_gaps=0
+PASS 10 scenarios, 6853 exact complex outputs
+PASS fold=2 exact_outputs=384 wide_preadd_events=384 stalled_outputs=816
+PASS fold=4 exact_outputs=384 wide_preadd_events=809 stalled_outputs=1266
+impulse PASS in=256 out=64 latency=12 cycles=265 blocked_input=0 source_gaps=0
+full_rate PASS in=4096 out=1024 latency=12 cycles=4105 blocked_input=0 source_gaps=0
+phase_change_no_stalls PASS in=4099 out=1024 latency=12 cycles=4105 blocked_input=0 source_gaps=0
+phase_change_stalls PASS in=4099 out=1024 latency=25 cycles=7991 blocked_input=1967 source_gaps=1921
+reset_with_pending_outputs PASS in=4099 out=1024 latency=27 cycles=7826 blocked_input=1896 source_gaps=1826
+large_bursty PASS in=8195 out=2048 latency=28 cycles=15892 blocked_input=3846 source_gaps=3846
+long_backpressure PASS in=2051 out=512 latency=416 cycles=10066 blocked_input=7063 source_gaps=944
+positive_clip PASS in=256 out=64 latency=12 cycles=265 blocked_input=0 source_gaps=0
+negative_clip PASS in=256 out=64 latency=12 cycles=265 blocked_input=0 source_gaps=0
+zero_and_tail PASS in=21 out=5 latency=12 cycles=29 blocked_input=0 source_gaps=0
+PASS 10 scenarios, 6853 exact complex outputs
+PASS both RTL architectures agree on 6853 complex outputs in 10 scenarios
+sweep_0 PASS in=4608 out=1152 latency=20 cycles=4625 blocked_input=0 source_gaps=0
+sweep_1 PASS in=4608 out=1152 latency=20 cycles=4625 blocked_input=0 source_gaps=0
+sweep_2 PASS in=4608 out=1152 latency=20 cycles=4625 blocked_input=0 source_gaps=0
+sweep_3 PASS in=4608 out=1152 latency=20 cycles=4625 blocked_input=0 source_gaps=0
+sweep_4 PASS in=4608 out=1152 latency=20 cycles=4625 blocked_input=0 source_gaps=0
+sweep_5 PASS in=4608 out=1152 latency=20 cycles=4625 blocked_input=0 source_gaps=0
+sweep_6 PASS in=4608 out=1152 latency=20 cycles=4625 blocked_input=0 source_gaps=0
+sweep_7 PASS in=4608 out=1152 latency=20 cycles=4625 blocked_input=0 source_gaps=0
+sweep_8 PASS in=4608 out=1152 latency=20 cycles=4625 blocked_input=0 source_gaps=0
+sweep_9 PASS in=4608 out=1152 latency=20 cycles=4625 blocked_input=0 source_gaps=0
+sweep_10 PASS in=4608 out=1152 latency=20 cycles=4625 blocked_input=0 source_gaps=0
+sweep_11 PASS in=4608 out=1152 latency=20 cycles=4625 blocked_input=0 source_gaps=0
+two_tone PASS in=4608 out=1152 latency=20 cycles=4625 blocked_input=0 source_gaps=0
+Info: Max frequency for clock '$glbnet$clk$TRELLIS_IO_IN': 41.02 MHz (FAIL at 50.00 MHz)
+Info: Max frequency for clock '$glbnet$clk$TRELLIS_IO_IN': 67.03 MHz (PASS at 50.00 MHz)
+Info: Program finished normally.
+PASS Chromium report width 390
+PASS Chromium report width 1280

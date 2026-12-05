@@ -1,0 +1,11 @@
+{
+  "wanted_delta_over_fs": 0.046875,
+  "blocker_delta_over_fs": 0.1875,
+  "wanted_gain_db": -0.0017677334135425605,
+  "blocker_gain_db": -84.59392487717219,
+  "blocker_rejection_relative_db": 84.59215714375864,
+  "normalization": "Fs = accepted input sample rate",
+  "first_output_latency_cycles": 20,
+  "steady_input_samples_per_clk": 1,
+  "steady_output_samples_per_4clk": 1
+}

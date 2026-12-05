@@ -1,0 +1,21 @@
+name: StreamDDC RTL and synthesis
+on: [push, pull_request]
+jobs:
+  rtl:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y iverilog yosys
+      - run: make compare
+      - run: make measure
+      - run: make synth
+      - uses: actions/upload-artifact@v4
+        with:
+          name: streamddc-evidence
+          path: |
+            build/functional.json
+            build/architecture-comparison.json
+            build/stage-edges.txt
+            build/resources.json
+            build/spectral_metrics.json
+            build/spectrum.csv

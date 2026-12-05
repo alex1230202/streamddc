@@ -1,0 +1,33 @@
+{
+  "device": "LFE5U-85F",
+  "package": "CABGA381",
+  "speed_grade": 6,
+  "seed": 7,
+  "io_constraints": "Unconstrained board I/O; internal clock-domain timing only",
+  "clock_domain": "$glbnet$clk$TRELLIS_IO_IN",
+  "target_mhz": 50,
+  "achieved_mhz": 41.3975830078125,
+  "closed": false,
+  "utilization": {
+    "DCCA": {
+      "available": 56,
+      "used": 1
+    },
+    "MULT18X18D": {
+      "available": 156,
+      "used": 36
+    },
+    "TRELLIS_COMB": {
+      "available": 83640,
+      "used": 6735
+    },
+    "TRELLIS_FF": {
+      "available": 83640,
+      "used": 4170
+    },
+    "TRELLIS_IO": {
+      "available": 365,
+      "used": 102
+    }
+  }
+}
